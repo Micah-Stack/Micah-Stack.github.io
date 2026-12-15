@@ -7,9 +7,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,100:123B5D&height=190&section=header&text=MICAH%20STACK&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=65&descColor=20BFE5" width="100%" />
 
-### Data Science Student | Analytical Problem Solver
+### Data Science Student 
 
-**Applying statistical methods, programming, and machine learning to understand complex data.**
+**Machine Learning and Data Analysis**
 
 <br>
 
@@ -29,7 +29,7 @@
 
 ---
 
-## / INTRODUCTION
+## INTRODUCTION
 
 I am a senior Data Science student at **Baldwin Wallace University**, with an expected graduation date of May 2027.
 
@@ -41,7 +41,7 @@ My approach to data science emphasizes both technical implementation and statist
 
 ---
 
-## / TECHNICAL FOCUS
+## TECHNICAL FOCUS
 
 <a name="technical-focus"></a>
 
@@ -56,7 +56,7 @@ My approach to data science emphasizes both technical implementation and statist
 
 ---
 
-## / EDUCATION
+## EDUCATION
 
 <a name="education"></a>
 
@@ -71,7 +71,7 @@ B.S. in Data Science | Expected May 2027
 
 ---
 
-## / CAREER DIRECTION
+## CAREER DIRECTION
 
 I am interested in opportunities involving data science, analytics, and quantitative problem-solving.
 
@@ -85,7 +85,7 @@ My primary areas of interest include:
 
 ---
 
-## / CONNECT
+## CONNECT
 
 <a name="connect"></a>
 
