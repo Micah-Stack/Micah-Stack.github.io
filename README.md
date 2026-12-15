@@ -93,7 +93,7 @@ I welcome opportunities to connect with professionals, collaborate on analytical
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/micah-stack-b17922448/"
+<a href="https://www.linkedin.com/in/micah-stack-b17922448/">
 <img src="https://img.shields.io/badge/LinkedIn-0B1F33?style=for-the-badge&logo=linkedin&logoColor=20BFE5" />
 </a>
 
