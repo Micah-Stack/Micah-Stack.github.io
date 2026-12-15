@@ -1,91 +1,110 @@
 
+<!-- ========================================== -->
+<!--              HOMEPAGE HEADER               -->
+<!-- ========================================== -->
+
 <div align="center">
 
-# MICAH STACK
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,100:123B5D&height=190&section=header&text=MICAH%20STACK&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=65&descColor=20BFE5" width="100%" />
 
-### DATA SCIENCE | ANALYTICS | MACHINE LEARNING
+### Data Science Student | Analytical Problem Solver
 
-**Turning data into meaningful insights.**
-
-I am a Data Science student at Baldwin Wallace University interested in statistical analysis, predictive modeling, and solving real-world problems through data.
+**Applying statistical methods, programming, and machine learning to understand complex data.**
 
 <br>
 
-<a href="#about-me">ABOUT ME</a> &nbsp; • &nbsp;
-<a href="#technical-skills">TECHNICAL SKILLS</a> &nbsp; • &nbsp;
-<a href="#education">EDUCATION</a> &nbsp; • &nbsp;
-<a href="#career-interests">CAREER INTERESTS</a>
+<a href="about.md">ABOUT ME</a> &nbsp; | &nbsp;
+<a href="#technical-focus">TECHNICAL FOCUS</a> &nbsp; | &nbsp;
+<a href="#education">EDUCATION</a> &nbsp; | &nbsp;
+<a href="#connect">CONNECT</a>
 
-<br>
+<br><br>
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=sqlite&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine_Learning-222222?style=flat-square" />
+<img src="https://img.shields.io/badge/Python-0B1F33?style=for-the-badge&logo=python&logoColor=20BFE5" />
+<img src="https://img.shields.io/badge/R-0B1F33?style=for-the-badge&logo=r&logoColor=20BFE5" />
+<img src="https://img.shields.io/badge/SQL-0B1F33?style=for-the-badge&logo=sqlite&logoColor=20BFE5" />
+<img src="https://img.shields.io/badge/Machine_Learning-0B1F33?style=for-the-badge&logoColor=20BFE5" />
 
 </div>
 
 ---
 
-## ABOUT ME
+## / INTRODUCTION
 
-I am a senior Data Science student at **Baldwin Wallace University**, expecting to graduate in May 2027.
+I am a senior Data Science student at **Baldwin Wallace University**, with an expected graduation date of May 2027.
 
-My interests lie at the intersection of data analysis, statistics, and machine learning. I enjoy working with complex datasets, identifying patterns, developing predictive models, and translating analytical results into meaningful conclusions.
+My academic and technical interests center on statistical analysis, predictive modeling, and machine learning. I enjoy working with complex datasets, identifying meaningful patterns, and developing analytical approaches to real-world problems.
 
-Through my academic coursework and independent projects, I have developed experience working with Python, R, SQL, and various data science tools. I am particularly interested in applying these skills to real-world problems and continuously expanding my technical abilities.
+My approach to data science emphasizes both technical implementation and statistical interpretation. Beyond developing models, I am interested in understanding the assumptions, evaluating performance, and translating analytical results into meaningful conclusions.
 
-I approach data science with an emphasis on analytical thinking, curiosity, and clear communication. I believe that effective data analysis goes beyond building models; it requires understanding the underlying problem and communicating what the results actually mean.
+[Learn more about my background and interests →](about.md)
 
-## TECHNICAL SKILLS
+---
 
-| Category | Technologies |
+## / TECHNICAL FOCUS
+
+<a name="technical-focus"></a>
+
+| Area | Technologies & Methods |
 |:---|:---|
 | Programming | Python, R, Java, SQL |
-| Data Analysis | Pandas, NumPy, tidyverse |
-| Databases | SQLite |
-| Machine Learning | Scikit-learn, LightGBM |
-| Visualization | Tableau, ggplot2, Matplotlib |
-| Development Tools | RStudio, Git, GitHub, Quarto |
+| Data Manipulation | Pandas, SQLite, tidyverse |
+| Statistical Analysis | Statistical inference, exploratory data analysis |
+| Machine Learning | Classification, regression, clustering, LightGBM |
+| Data Visualization | Tableau, ggplot2, Matplotlib |
+| Development | RStudio, Git, GitHub, Quarto |
 
-## EDUCATION
+---
+
+## / EDUCATION
+
+<a name="education"></a>
 
 **Baldwin Wallace University**  
 Berea, Ohio
 
-Bachelor's Degree in Data Science  
-Expected Graduation: May 2027
+B.S. in Data Science | Expected May 2027
 
 - GPA: 3.97
 - President's Scholarship Recipient
 - Four-Time Dean's List Recipient
 
-## CAREER INTERESTS
+---
 
-I am interested in pursuing opportunities in data science, data analytics, and related analytical fields.
+## / CAREER DIRECTION
 
-Some areas I am particularly interested in include:
+I am interested in opportunities involving data science, analytics, and quantitative problem-solving.
 
-- Predictive modeling and machine learning
-- Statistical analysis and inference
-- Data visualization and business intelligence
-- Data-driven decision-making
-- Exploring and interpreting complex datasets
+My primary areas of interest include:
 
-## CURRENTLY DEVELOPING
-
-I am continually expanding my technical skill set through coursework, independent projects, and practical applications of data science.
-
-My current focus is on strengthening my Python and R programming abilities, developing more advanced machine learning applications, and building a professional portfolio that demonstrates my analytical and technical capabilities.
+- Statistical modeling and predictive analytics
+- Machine learning and model evaluation
+- Data exploration and feature engineering
+- Data visualization and analytical communication
+- Applying quantitative methods to business and real-world problems
 
 ---
 
+## / CONNECT
+
+<a name="connect"></a>
+
+I welcome opportunities to connect with professionals, collaborate on analytical projects, and explore opportunities in data science and analytics.
+
 <div align="center">
 
-**THANK YOU FOR VISITING MY PORTFOLIO**
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0B1F33?style=for-the-badge&logo=linkedin&logoColor=20BFE5" />
+</a>
 
-[LinkedIn](YOUR_LINKEDIN_URL) &nbsp; • &nbsp; [Email](mailto:YOUR_EMAIL_ADDRESS)
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+<img src="https://img.shields.io/badge/Email-0B1F33?style=for-the-badge&logo=gmail&logoColor=20BFE5" />
+</a>
 
-<sub>Data Science | Analytics | Continuous Learning</sub>
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,100:123B5D&height=65&section=footer" width="100%" />
+
+<sub>MICHAH STACK | DATA SCIENCE PORTFOLIO | 2026</sub>
 
 </div>
