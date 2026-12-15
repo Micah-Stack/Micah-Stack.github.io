@@ -3,6 +3,10 @@
 <!--              HOMEPAGE HEADER               -->
 <!-- ========================================== -->
 
+body {
+  background-color: #E0FFFF; /* Light Cyan */
+}
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F33,100:123B5D&height=190&section=header&text=MICAH%20STACK&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=DATA%20SCIENCE%20%7C%20ANALYTICS%20%7C%20MACHINE%20LEARNING&descSize=14&descAlignY=65&descColor=20BFE5" width="100%" />
