@@ -7,13 +7,13 @@
 
 </div>
 
-# / BACKGROUND
+# BACKGROUND
 
 I am currently a senior Data Science student at **Baldwin Wallace University** in Berea, Ohio, expecting to graduate in May 2027.
 
 My academic experience has provided a foundation in computer science, statistics, data management, and machine learning. Through coursework and applied projects, I have developed an interest in using quantitative methods and computational tools to investigate complex problems.
 
-# / ACADEMIC DEVELOPMENT
+# ACADEMIC DEVELOPMENT
 
 My education has allowed me to develop experience across several areas of computer science and data science.
 
@@ -33,7 +33,7 @@ Some of my relevant coursework includes:
 - President's Scholarship Recipient
 - Four-Time Dean's List Recipient
 
-# / TECHNICAL DEVELOPMENT
+# TECHNICAL DEVELOPMENT
 
 My technical development has focused on building practical programming and analytical skills.
 
@@ -53,7 +53,7 @@ My machine learning experience includes classification, regression, clustering, 
 
 I value effective data visualization as an important part of analytical communication. I have worked with Tableau and programming-based visualization tools to communicate patterns and findings.
 
-# / ANALYTICAL APPROACH
+# ANALYTICAL APPROACH
 
 I believe effective data science requires more than simply applying algorithms to datasets.
 
@@ -68,7 +68,7 @@ My approach to analytical problems generally involves:
 
 I place particular importance on understanding why an analytical method is appropriate rather than relying exclusively on its output.
 
-# / AREAS OF INTEREST
+# AREAS OF INTEREST
 
 I am particularly interested in developing further expertise in:
 
@@ -78,7 +78,7 @@ I am particularly interested in developing further expertise in:
 - Advanced data visualization
 - Quantitative research and applied statistics
 
-# / PROFESSIONAL OBJECTIVES
+# PROFESSIONAL OBJECTIVES
 
 As I continue developing my technical abilities, I am seeking opportunities to apply my academic background to practical analytical problems.
 
