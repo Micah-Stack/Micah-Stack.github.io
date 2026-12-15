@@ -93,11 +93,11 @@ I welcome opportunities to connect with professionals, collaborate on analytical
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/micah-stack-b17922448/"
 <img src="https://img.shields.io/badge/LinkedIn-0B1F33?style=for-the-badge&logo=linkedin&logoColor=20BFE5" />
 </a>
 
-<a href="mailto:YOUR_EMAIL_ADDRESS">
+<a href="mailto:micahdstack@gmail.com">
 <img src="https://img.shields.io/badge/Email-0B1F33?style=for-the-badge&logo=gmail&logoColor=20BFE5" />
 </a>
 
