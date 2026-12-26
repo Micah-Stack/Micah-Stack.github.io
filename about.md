@@ -29,7 +29,7 @@ Some of my relevant coursework includes:
 
 **Academic Recognition**
 
-- 3.97 cumulative GPA at Baldwin Wallace University
+- 3.90 cumulative GPA at Baldwin Wallace University
 - President's Scholarship Recipient
 - Four-Time Dean's List Recipient
 
