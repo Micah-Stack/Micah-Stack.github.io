@@ -21,10 +21,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Python-0B1F33?style=for-the-badge&logo=python&logoColor=20BFE5" />
-<img src="https://img.shields.io/badge/R-0B1F33?style=for-the-badge&logo=r&logoColor=20BFE5" />
-<img src="https://img.shields.io/badge/SQL-0B1F33?style=for-the-badge&logo=sqlite&logoColor=20BFE5" />
-<img src="https://img.shields.io/badge/Machine_Learning-0B1F33?style=for-the-badge&logoColor=20BFE5" />
+
 
 </div>
 
