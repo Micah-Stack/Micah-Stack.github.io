@@ -3,9 +3,6 @@
 <!--              HOMEPAGE HEADER               -->
 <!-- ========================================== -->
 
-body {
-  background-color: #E0FFFF; /* Light Cyan */
-}
 
 <div align="center">
 
@@ -69,7 +66,7 @@ Berea, Ohio
 
 B.S. in Data Science | Expected May 2027
 
-- GPA: 3.97
+- GPA: 3.90
 - President's Scholarship Recipient
 - Four-Time Dean's List Recipient
 
