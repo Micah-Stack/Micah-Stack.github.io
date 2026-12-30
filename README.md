@@ -16,7 +16,7 @@
 
 <a href="about.md">ABOUT ME</a> &nbsp; | &nbsp;
 <a href="#technical-focus">TECHNICAL FOCUS</a> &nbsp; | &nbsp;
-<a href="#technical-focus">PROJECTS</a> &nbsp; | &nbsp;
+<a href="#projects">PROJECTS</a> &nbsp; | &nbsp;
 <a href="#education">EDUCATION</a> &nbsp; | &nbsp;
 <a href="#connect">CONNECT</a>
 
