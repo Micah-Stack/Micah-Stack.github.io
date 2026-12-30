@@ -83,11 +83,11 @@ My primary areas of interest include:
 
 ---
 
-## / SELECTED PROJECTS
+## SELECTED PROJECTS
 
 Academic and collaborative data science projects demonstrating predictive modeling, statistical analysis, and analytical problem-solving.
 
-### 01 / SUPERVISED MACHINE LEARNING
+### 1. SUPERVISED MACHINE LEARNING
 
 **Predicting Superconducting Critical Temperatures**
 
@@ -110,7 +110,7 @@ Developed and evaluated regression models to predict superconducting critical te
 
 ---
 
-### 02 / DATA ANALYTICS & PREDICTIVE MODELING
+### 2. DATA ANALYTICS & PREDICTIVE MODELING
 
 **Collaborative Animal Shelter Analytics Project**
 
@@ -128,7 +128,8 @@ Collaborative academic project analyzing large-scale animal shelter data to inve
 
 **Access:** Project materials are not publicly available due to confidentiality restrictions.
 
----
+**Project Links:**
+- [Project Info](https://github.com/Micah-Stack/Shelter-Animals-Case-Study/README)
 
 ## CONNECT
 
