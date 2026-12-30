@@ -129,7 +129,7 @@ Collaborative academic project analyzing large-scale animal shelter data to inve
 **Access:** Project materials are not publicly available due to confidentiality restrictions.
 
 **Project Links:**
-- [Project Info](https://github.com/Micah-Stack/Shelter-Animals-Case-Study/README](https://github.com/Micah-Stack/Shelter-Animals-Case-Study/blob/main/README.md)
+- [Project Info]([https://github.com/Micah-Stack/Shelter-Animals-Case-Study/README](https://github.com/Micah-Stack/Shelter-Animals-Case-Study/blob/main/README.md](https://github.com/Micah-Stack/Shelter-Animals-Case-Study/blob/main/README.md))
 
 ## CONNECT
 
