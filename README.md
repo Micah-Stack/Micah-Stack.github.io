@@ -83,6 +83,53 @@ My primary areas of interest include:
 
 ---
 
+## / SELECTED PROJECTS
+
+Academic and collaborative data science projects demonstrating predictive modeling, statistical analysis, and analytical problem-solving.
+
+### 01 / SUPERVISED MACHINE LEARNING
+
+**Predicting Superconducting Critical Temperatures**
+
+`Python` `Pandas` `NumPy` `Scikit-learn`
+
+Developed and evaluated regression models to predict superconducting critical temperatures using material-property data.
+
+**Technical Focus**
+- Exploratory data analysis and data preprocessing
+- Regression modeling and model comparison
+- Cross-validation and hyperparameter tuning
+- Permutation feature importance
+
+**Best Performing Model:** Histogram-Based Gradient Boosting
+
+**Project Links:**
+- [GitHub Repository](https://github.com/Micah-Stack/Superconductivity-Critical-Temperature)
+- [Analysis Notebook](https://github.com/Micah-Stack/Superconductivity-Critical-Temperature/blob/main/Superconductivity_Critical_Temperature_Analysis.ipynb)
+- [Project Poster (PDF)](https://github.com/Micah-Stack/Superconductivity-Critical-Temperature/tree/main/images)
+
+---
+
+### 02 / DATA ANALYTICS & PREDICTIVE MODELING
+
+**Collaborative Animal Shelter Analytics Project**
+
+`R` `Data Analysis` `Feature Engineering` `Machine Learning`
+
+Collaborative academic project analyzing large-scale animal shelter data to investigate patterns in shelter intake and outcomes.
+
+**Technical Focus**
+- Data preparation and transformation
+- Exploratory data analysis
+- Feature engineering
+- Predictive modeling
+
+**Project Type:** Collaborative Academic Research
+
+**Access:** Project materials are not publicly available due to confidentiality restrictions.
+
+---
+
 ## CONNECT
 
 <a name="connect"></a>
