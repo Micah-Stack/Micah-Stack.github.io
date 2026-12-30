@@ -84,7 +84,7 @@ My primary areas of interest include:
 
 ---
 
-## SELECTED PROJECTS
+## PROJECTS
 
 Academic and collaborative data science projects demonstrating predictive modeling, statistical analysis, and analytical problem-solving.
 
